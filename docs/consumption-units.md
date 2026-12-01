@@ -9,7 +9,7 @@ The OWOX BI Streaming product automatically tracks user activity on your website
 
 OWOX BI Streaming supports **two types** of data streaming: **Client-Side** and **Server-Side**.
 
-Consumption Units for Streaming represent the **count of unique users** and are determined by the selected [**type of streaming**](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/setup.md#how-to-set-up-ga4-event-based-web-streaming-client-side--server-side):
+Consumption Units for Streaming represent the **count of unique users** and are determined by the selected [**type of streaming**](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/setup.md#streaming-types):
 
 -   **Client-Side Users**;
 -   **Server-Side Users**.
@@ -24,7 +24,7 @@ A unique user is a website visitor associated with a unique identifier whose Big
 
 #### OWOX BI GA4 Events-based
 
-In [OWOX BI GA4 Events-based](https://github.com/OWOX/streaming-plugin/tree/main/docs/ga4-events-based) streaming, unique users are calculated using the `owox.user_id` field, depending on the `privacy_info` and `request_source` fields within the OWOX BI Streaming ID. Consider three cases:
+In [OWOX BI GA4 Events-based](https://github.com/OWOX/streaming-plugin/tree/main/docs/ga4-events-based) streaming, unique users are calculated within one OWOX BI Streaming using the `owox.user_id` field, depending on the `privacy_info` and `owox.request_source` fields. Consider three cases:
 
 **Formula for events with user's consent**
 
@@ -34,7 +34,7 @@ count(distinct(owox.user_id)) WHERE privacy_info.analytics_storage = 'Yes' or pr
 
 **Formula for events without user's consent**
 
-Some events don't have either `owox.user_id` or any other identifiers. The cause is [PII data processing](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#how-ga4-event-based-web-streaming-works-with-google-consent-mode) according to Google Consent Mode.
+Some events don't have either `owox.user_id` or any other identifiers. The cause is [PII data processing](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#pii-data-processing-according-to-google-consent-mode) according to Google Consent Mode.
 
 ```sql
 count(distinct(owox.event_id))/10 WHERE privacy_info.analytics_storage = 'No'
@@ -57,9 +57,9 @@ For events without `cid`, `uid`, or `ouid`:
 count(distinct(owox.event_id)) WHERE owox.request_source = 'Measurement Protocol'
 ```
 
-#### OWOX BI GAU Hit-based
+#### OWOX BI Hit-based web streaming
 
-In [OWOX BI GAU Hit-based](https://github.com/OWOX/streaming-plugin/tree/main/docs/hit-based) streaming, unique users are calculated using the `userId` and/or `clientId` fields within the OWOX BI Streaming ID\*.
+In [OWOX BI Hit-based web streaming](https://github.com/OWOX/streaming-plugin/tree/main/docs/hit-based), unique users are calculated within one OWOX BI Streaming using the `userId` and/or `clientId` fields\*.
 
 Only the `userId` (&uid) parameter values are used for calculation here. The userId values sent in custom dimensions are not taken into account. `clientId` (&cid) for non-consent users are also taken into account.
 
@@ -69,13 +69,13 @@ Only the `userId` (&uid) parameter values are used for calculation here. The use
 
 If your OWOX BI project has more than one Streaming, the subscription plan considers the unique users of all your Streaming during the reporting period (month).
 
-**Example:** Your OWOX BI project has two [OWOX BI GA4 events-based web streamings to Google BigQuery](https://github.com/OWOX/streaming-plugin/tree/main/docs/ga4-events-based) and one [OWOX BI GAU Hit-based streaming](https://github.com/OWOX/streaming-plugin/tree/main/docs/hit-based). At the end of the billing period, you get these unique users processing statistics:
+**Example:** Your OWOX BI project has two [OWOX BI GA4 events-based web streamings to Google BigQuery](https://github.com/OWOX/streaming-plugin/tree/main/docs/ga4-events-based) and one [OWOX BI Hit-based web streaming](https://github.com/OWOX/streaming-plugin/tree/main/docs/hit-based). At the end of the billing period, you get these unique users processing statistics:
 
 | Streaming | Unique users |
 | --- | --- |
 | OWOX BI GA4 events-based web streaming to Google BigQuery | 500,000 + 390,000 = 890,000 |
-| OWOX BI GAU Hit-based streaming | 100,000 |
-| **Total of the unique users** (in both streaming) | **990,000** (890,000 + 100,000) |
+| OWOX BI Hit-based web streaming | 100,000 |
+| **Total of the unique users** (across all streamings) | **990,000** (890,000 + 100,000) |
 
 > **NOTE:**  
 > Unique users are calculated each day in the UTC time zone, thus the count of users a day may vary depending on your time zone.
