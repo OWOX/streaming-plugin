@@ -8,7 +8,7 @@
 - [Collecting OWOX User ID](#collecting-owox-user-id)
 - [Differences between the session data collection algorithms](#differences-between-the-session-data-collection-algorithms)
 - [Collecting and updating data about Google Ads campaigns with auto-tagging in session data tables](#collecting-and-updating-data-about-google-ads-campaigns-with-auto-tagging-in-session-data-tables)
-- [The definitions of device categories in the "owoxbi_sessions" tables](#the-definitions-of-device-categories-in-the-owoxbisessions-tables)
+- [The definitions of device categories in the "owoxbi_sessions" tables](#the-definitions-of-device-categories-in-the-owoxbi_sessions-tables)
 - [How hits-based website streaming works with Google Consent Mode](#how-hits-based-website-streaming-works-with-google-consent-mode)
 
 ## Collecting and updating User ID, userEmail, and userPhone data
