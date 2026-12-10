@@ -140,7 +140,7 @@ Before you start sending events, check the following statements:  
 -   The access point processes each request sent to it and stores it in the `debug_info.raw_request` field as it is without changes.
 -   You can send **any events**, for example:
     -   Regardless of when these events happened (events from yesterday can be sent today with the actual date and time).
-    -   Any events with your list of `event_params` fields can be sent. The OWOX BI algorithm does not automatically add [parameters](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#list-of-event-parameters-that-owox-bi-algorithm-adds-in-the-eventparams-field) (with the key name '**&ep.\***') to events sent via the Measurement Protocol. Geodata is also not determined automatically; see the `ip_override` parameter in Optional parameters.
+    -   Any events with your list of `event_params` fields can be sent. The OWOX BI algorithm does not automatically add [parameters](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#list-of-event-parameters-that-owox-bi-algorithm-adds-in-the-event_params-field) (with the key name '**&ep.\***') to events sent via the Measurement Protocol. Geodata is also not determined automatically; see the `ip_override` parameter in Optional parameters.
 
 ### Request requirements
 

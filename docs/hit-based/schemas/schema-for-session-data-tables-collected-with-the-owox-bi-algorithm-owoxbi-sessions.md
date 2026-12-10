@@ -31,7 +31,7 @@ The columns within the table are listed below.
 | `newVisits` | INTEGER | The total number of new users in the session. If this is the first visit, this value is 1, otherwise null |
 | `landingPage` | STRING | A URL address of the first hit in the session without any query parameters such as UTM tags. This field helps unite the same landing pages from the sessions with different sources. |
 | `device` | RECORD | This section contains information about the user devices |
-| device.deviceCategory | STRING | The type of the user's device:<br>\-tv;<br>\- game console;<br>\- robot;<br>\- set-top box;<br>\- robot mobile;<br>\- unknown;<br>\- hacker;<br>\- virtual reality;<br>\- anonymizer<br>[Full list and definitions](https://github.com/OWOX/streaming-plugin/blob/main/docs/hit-based/how-data-is-collected.md#the-definitions-of-device-categories-in-the-owoxbisessions-tables) |
+| device.deviceCategory | STRING | The type of the user's device:<br>\-tv;<br>\- game console;<br>\- robot;<br>\- set-top box;<br>\- robot mobile;<br>\- unknown;<br>\- hacker;<br>\- virtual reality;<br>\- anonymizer<br>[Full list and definitions](https://github.com/OWOX/streaming-plugin/blob/main/docs/hit-based/how-data-is-collected.md#the-definitions-of-device-categories-in-the-owoxbi_sessions-tables) |
 | `device.browser` | STRING | The browser used |
 | `device.browserVersion` | STRING | The version of the browser used |
 | `device.operatingSystem` | STRING | The operating system of the device |

@@ -101,7 +101,7 @@
 | `event_timestamp` | INTEGER | The time (in microseconds, UTC) at which the event was logged on the client. |
 | `event_previous_timestamp` | INTEGER | The time (in microseconds, UTC) at which the event was previously logged on the client. |
 | `event_name` | STRING | The name of the event. The [table clustering](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#mastering-clustered-tables-in-event-based-streaming) is configured based on this field. |
-| `event_params` | RECORD | A repeated record of [the parameters](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#list-of-event-parameters-that-owox-bi-algorithm-adds-in-the-eventparams-field) associated with this event. |
+| `event_params` | RECORD | A repeated record of [the parameters](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#list-of-event-parameters-that-owox-bi-algorithm-adds-in-the-event_params-field) associated with this event. |
 | `event_params.key` | STRING | The event parameter's key. |
 | `event_params.value` | RECORD | A record of the event parameter's value. |
 | `event_params.value.string_value` | STRING | The string value of the event parameter. |

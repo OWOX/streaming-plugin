@@ -2,7 +2,7 @@
 
 - [The reasons of data discrepancies between OWOX Streaming and GA4 Big Query Export](#the-reasons-of-data-discrepancies-between-owox-streaming-and-ga4-big-query-export)
 - [How GA4 event-based web streaming works with Google Consent Mode](#how-ga4-event-based-web-streaming-works-with-google-consent-mode)
-- [List of event parameters that OWOX BI algorithm adds in the 'event_params' field](#list-of-event-parameters-that-owox-bi-algorithm-adds-in-the-eventparams-field)
+- [List of event parameters that OWOX BI algorithm adds in the 'event_params' field](#list-of-event-parameters-that-owox-bi-algorithm-adds-in-the-event_params-field)
 - [How OWOX BI web streaming processes and stores Events with multiple sources](#how-owox-bi-web-streaming-processes-and-stores-events-with-multiple-sources)
 - [How to get sequence number of the event?](#how-to-get-sequence-number-of-the-event)
 - [Mastering clustered tables in Event-based streaming](#mastering-clustered-tables-in-event-based-streaming)
