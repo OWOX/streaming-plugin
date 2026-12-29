@@ -24,7 +24,7 @@
 -   Using the Measurement Protocol: if you are sending data to GA4 via MP, it should also send data to OWOX Streaming, at our access point.
 -   Limit on the amount of data in GA4 BigQuery Export (1 million events per day according to the documentation). So far, this is still not working.
 -   Changing the time zone. When exporting, data is compiled for a resource over 24 hours, taking into account the time zone (documentation).
--   Using Consent Mode. If a user accepts the Consent Mode setting, the event will be sent in OWOX Streaming, but without data on user\_pseudo\_id, ga\_session\_id, IP, owox.user\_id. In the case of using GA4 and the available user\_id, the event will be sent to GA4 with the user\_id. Without user\_id GA4 will collect non-personal information. 
+-   Using Consent Mode. If a user declines the Consent Mode setting, the event will be sent in OWOX Streaming, but without data on user\_pseudo\_id, ga\_session\_id, IP, owox.user\_id. In the case of using GA4 and the available user\_id, the event will be sent to GA4 with the user\_id. Without user\_id GA4 will collect non-personal information. 
 
 ### List of reasons for discrepancies between OWOX Streaming/Sessions & Interface.
 
@@ -67,7 +67,7 @@
 -   Check the [time zone settings](https://support.google.com/analytics/answer/1010249?hl=en) in GA4 and OWOX Streaming. When exporting, a 24-hour resource download is created, taking into account the time zone.
 -   Consider [Consent Mode settings](https://support.google.com/tagmanager/answer/10718549?hl=en) for GA4 and OWOX Streaming. | -   Delay in data collection, [comparisons should be made on data older than 72 hours](https://developers.google.com/analytics/blog/2023/bigquery-vs-ui?hl=ru#data_collection_delay).
 -   [Limit](https://support.google.com/analytics/answer/11202874?sjid=11452558437667534953-EU) on the amount of data in GA4 BigQuery Export. ( )
--   Consent Mode settings for GA4 and OWOX Streaming. If the user accepts the Consent Mode setting, the event will be sent in OWOX Streaming, but without data on user IDs, the event will not be sent in GA4. |
+-   Consent Mode settings for GA4 and OWOX Streaming. If the user declines the Consent Mode setting, the event will be sent in OWOX Streaming, but without data on user IDs, the event will not be sent in GA4. |
 
 ## How GA4 event-based web streaming works with Google Consent Mode
 
