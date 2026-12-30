@@ -343,7 +343,7 @@ SELECT * FROM uniqueHistTable
 To enable the [collection of user behavior data](https://github.com/OWOX/streaming-plugin/tree/main/docs/hit-based), you need to grant OWOX BI access to your data sources:
 
 -   To a [View](https://support.google.com/analytics/answer/2649553?hl=en) associated with the required property in your Google Analytics account. For authentication, use your Google account with the [Edit rights](https://support.google.com/analytics/answer/2884495?hl=en) at a View level.
--   To your Google BigQuery project. For authentication, use your Google account that is assigned the [BigQuery Data Editor and BigQuery User roles](https://www.owox.com/docs/storages/google-bigquery/) in the Google Cloud Platform service.
+-   To your Google BigQuery project. For authentication, use your Google account that is assigned the [BigQuery Data Editor and BigQuery User roles](https://www.owox.com/docs/storages/supported-storages/google-bigquery) in the Google Cloud Platform service.
 
 If your credentials to Google Analytics / Google BigQuery are changed or you’re asked to re-authenticate in service, follow the instructions below:
 

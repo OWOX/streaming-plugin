@@ -59,7 +59,7 @@
 -   New session starts if there is was change in the UTM markup.
 -   DataTransfer has no date, that could be connected with a click, so we can not match data with the new campaign, and taking the first one in the list.  |
 | -   events | -   Settings in GTM for OWOX Streaming and GA4 (tag activation rules must be the same). It is also necessary to ensure that all custom tags used to transmit events in GA4 are also duplicated in OWOX Streaming.
-<br>-   Check that the settings related to the [Content Security Policy](https://www.owox.com/changelog/) on the client side do not block the sending of hits to OWOX Streaming.
+<br>-   Check that the settings related to the [Content Security Policy](https://www.owox.com/product/changelog) on the client side do not block the sending of hits to OWOX Streaming.
 <br>-   Referral exclusion list settings in GA4 that are in the main stream should be duplicated in Data Stream OWOX
 <br>-   [Filter settings](https://support.google.com/analytics/answer/13296761?hl=en) in GA4 that are in the main stream must be duplicated in Data Stream OWOX.
 <br>-   If using the [Measurement Protocol for GA4](https://support.google.com/analytics/answer/9900444?hl=en), you also need to [transfer data to OWOX Streaming](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/data-sending-options.md#sending-data-from-your-server-using-the-measurement-protocol) to the appropriate access point.
@@ -143,9 +143,9 @@ In this article, you can see the full list of parameters that are automatically 
 | `fbclid` | Facebook Click Identifier used by Facebook for tracking |
 | `screen_resolution` | Resolution of users' screens |
 | `ip` | IP address of a user device (compatible with [Consent Mode](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#how-ga4-event-based-web-streaming-works-with-google-consent-mode)) |
-| `wbraid` | Used for web-to-app measurement (for iOS 14+). [More details](https://www.owox.com/changelog/) |
-| `gbraid` | Used for app-to-app measurement (for iOS 14+). [More details](https://www.owox.com/changelog/) |
-| `measurement_id` | GA4 stream which was used to send an event. [More details](https://www.owox.com/changelog/) |
+| `wbraid` | Used for web-to-app measurement (for iOS 14+). [More details](https://www.owox.com/product/changelog) |
+| `gbraid` | Used for app-to-app measurement (for iOS 14+). [More details](https://www.owox.com/product/changelog) |
+| `measurement_id` | GA4 stream which was used to send an event. [More details](https://www.owox.com/product/changelog) |
 
 Please note, that the '`event_params`' field could have additional parameters with the source/medium info on the Event level. [Read more in this article](https://github.com/OWOX/streaming-plugin/blob/main/docs/ga4-events-based/faq.md#how-owox-bi-web-streaming-processes-and-stores-events-with-multiple-sources).
 
@@ -327,7 +327,7 @@ This article will explore situations where OWOX BI GA4 Streaming might fail to r
 
 | Reason | Consequence | Actions required |
 | --- | --- | --- |
-| The OWOX BI service account currently lacks access to your Google BigQuery datasets. OWOX BI is unable to collect data into your BigQuery dataset. | Data loss | -   Follow [these instructions](https://www.owox.com/docs/storages/google-bigquery/) to grant access to this dataset for the OWOX BI service account.
+| The OWOX BI service account currently lacks access to your Google BigQuery datasets. OWOX BI is unable to collect data into your BigQuery dataset. | Data loss | -   Follow [these instructions](https://www.owox.com/docs/storages/supported-storages/google-bigquery) to grant access to this dataset for the OWOX BI service account.
 -   Wait 20-30 minutes for the changes to take effect.
 -   Ensure that you no longer experience data loss. |
 
@@ -351,7 +351,7 @@ This article will explore situations where OWOX BI GA4 Streaming might fail to r
 
 | Reason | Consequence | Actions required |
 | --- | --- | --- |
-| OWOX BI could not find the BigQuery dataset; it either does not exist, or there is no access to it. | Data loss | -   Go to the [Google Cloud Console](https://console.cloud.google.com/bigquery) as soon as possible, and make sure that your BigQuery dataset exists. Then share it with the OWOX BI service account by following [these instructions](https://www.owox.com/docs/storages/google-bigquery/).
+| OWOX BI could not find the BigQuery dataset; it either does not exist, or there is no access to it. | Data loss | -   Go to the [Google Cloud Console](https://console.cloud.google.com/bigquery) as soon as possible, and make sure that your BigQuery dataset exists. Then share it with the OWOX BI service account by following [these instructions](https://www.owox.com/docs/storages/supported-storages/google-bigquery).
 -   Wait 20-30 minutes for the changes to take effect.
 -   Ensure that you no longer experience data loss. |
 
@@ -360,7 +360,7 @@ This article will explore situations where OWOX BI GA4 Streaming might fail to r
 | Reason | Consequence | Actions required |
 | --- | --- | --- |
 | OWOX BI could not find the Google Cloud Project; it either does not exist, or there is no access to it. | Data loss | -   Go to the [Google Cloud Console](https://console.cloud.google.com/bigquery) as soon as possible, and make sure that your Project exists.
--   Share the dataset with the OWOX BI service account by following [these instructions](https://www.owox.com/docs/storages/google-bigquery/).
+-   Share the dataset with the OWOX BI service account by following [these instructions](https://www.owox.com/docs/storages/supported-storages/google-bigquery).
 -   Wait 20-30 minutes for the changes to take effect.
 -   Ensure that you no longer experience data loss. |
 

@@ -115,7 +115,7 @@
 ## Batch Events
 
 > **Note:**  
-> These fields were added starting from January 1, 2024, initially set to 'NULL'. Actual values from received events started being parsed and saved into these fields beginning on January 22, 2025. [More details](https://www.owox.com/changelog/)
+> These fields were added starting from January 1, 2024, initially set to 'NULL'. Actual values from received events started being parsed and saved into these fields beginning on January 22, 2025. [More details](https://www.owox.com/product/changelog)
 
 | Field name | Type | Description |
 | --- | --- | --- |
@@ -171,7 +171,7 @@
 | `items.promotion_name` | STRING | The name of a product promotion. |
 | `items.creative_name` | STRING | The name of a creative used in a promotional spot. |
 | `items.creative_slot` | STRING | The name of a creative slot. |
-| `items.item_params` | RECORD | This field was added starting from January 1, 2023, initially set to 'NULL'. Actual values from received events started being parsed and saved into these fields beginning on March 13, 2024. [More details](https://www.owox.com/changelog/) |
+| `items.item_params` | RECORD | This field was added starting from January 1, 2023, initially set to 'NULL'. Actual values from received events started being parsed and saved into these fields beginning on March 13, 2024. [More details](https://www.owox.com/product/changelog) |
 | `items.item_params.key` | STRING |   |
 | `items.item_params.value` | RECORD |   |
 | `items.item_params.value.string_value` | STRING |   |
@@ -198,7 +198,7 @@ The following fields are based on [the consent status of your users when you are
 ## Collected Traffic Source
 
 > **Note:**  
-> These fields were added starting from January 1, 2024. Actual values from received events started being parsed and saved into these fields beginning on January 22, 2025. [More details](https://www.owox.com/changelog/)
+> These fields were added starting from January 1, 2024. Actual values from received events started being parsed and saved into these fields beginning on January 22, 2025. [More details](https://www.owox.com/product/changelog)
 
 | Field name | Type | Description |
 | --- | --- | --- |
@@ -219,7 +219,7 @@ The following fields are based on [the consent status of your users when you are
 ## Session Traffic Source Last Click
 
 > **Note:**  
-> These fields were added starting from January 1, 2024, and are not populated. [More details](https://www.owox.com/changelog/)
+> These fields were added starting from January 1, 2024, and are not populated. [More details](https://www.owox.com/product/changelog)
 
 | Field name | Type | Description |
 | --- | --- | --- |
@@ -303,7 +303,7 @@ The following fields are based on [the consent status of your users when you are
 ## Publisher
 
 > **Note:**  
-> These fields were added starting from January 1, 2024, and are not populated. [More details](https://www.owox.com/changelog/)
+> These fields were added starting from January 1, 2024, and are not populated. [More details](https://www.owox.com/product/changelog)
 
 | Field name | Type | Description |
 | --- | --- | --- |

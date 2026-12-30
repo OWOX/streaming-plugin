@@ -17,7 +17,7 @@ The collected hit data is uploaded to BigQuery tables in real-time. Session data
 
 ### What you need before creating a pipeline
 
-1.  To use Google BigQuery and create a streaming pipeline in OWOX BI, you need a [Google Cloud Platform project](https://cloud.google.com/bigquery/sign-up) with [activated billing](https://support.google.com/cloud/answer/6288653). Read more about how to set up Google BigQuery [in this article](https://www.owox.com/docs/storages/google-bigquery/).
+1.  To use Google BigQuery and create a streaming pipeline in OWOX BI, you need a [Google Cloud Platform project](https://cloud.google.com/bigquery/sign-up) with [activated billing](https://support.google.com/cloud/answer/6288653). Read more about how to set up Google BigQuery [in this article](https://www.owox.com/docs/storages/supported-storages/google-bigquery).
 2.  To create a user behavior data pipeline, you need a subscription to the plan **Growth**, **Professional**, **Marketing Data**, **Reports & Attribution**, or **Enterprise** in OWOX BI. [Session cost attribution](https://github.com/OWOX/transformations-plugin/blob/main/docs/templates/costs-attribution.md#calculation-examples-for-the-adcost-and-attributedadcost-fields) for this pipeline is not available in the **Marketing Data** subscription.
 
 ### How to create a pipeline
