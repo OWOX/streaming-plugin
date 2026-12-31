@@ -158,7 +158,7 @@ Tables contain all the fields that are sent using [The Enhanced Ecommerce plug-i
 | `timingInfo.serverResponse` | INTEGER | [Server Response Time](https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=site_speed&jump=ga_serverresponsetime)<br>The field is automatically filled in for the hit types 'timing' and 'adtiming'. |
 | `timingInfo.DOMInteractive` | INTEGER | [Document Interactive Time](https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=site_speed&jump=ga_dominteractivetime)<br>The field is automatically filled in for the hit types 'timing' and 'adtiming'. |
 | `timingInfo.contentLoad` | INTEGER | [Document Content Loaded Time](https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=site_speed&jump=ga_domcontentloadedtime)<br>The field is automatically filled in for the hit types 'timing' and 'adtiming'. |
-| `privacy_info` | RECORD | Added: October 4, 2022. [Read more in the changelog](https://www.owox.com/changelog/). |
+| `privacy_info` | RECORD | Added: October 4, 2022. [Read more in the changelog](https://www.owox.com/product/changelog). |
 | `privacy_info.ads_storage` | STRING | Whether ad targeting is enabled for a user. Possible values: Yes, No, null. |
 | `privacy_info.analytics_storage` | STRING | Whether Analytics storage is enabled for a user. Possible values: Yes, No, null. |
 | `privacy_info.uses_transient_token` | STRING | Whether a web user has denied Analytics storage and the developer has enabled measurement without cookies based on transient tokens in server data. Possible values: Yes, No, null. |

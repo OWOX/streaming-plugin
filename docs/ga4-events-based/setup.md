@@ -12,7 +12,7 @@ This article describes event-based web streaming setup steps. 
 
 ### Getting started requirements
 
--   You are using the Google Cloud Platform and have an active project. And you have a **BigQuery Admin** or **BigQuery Data Owner** role ([how to set up GCP](https://www.owox.com/docs/storages/google-bigquery/)).
+-   You are using the Google Cloud Platform and have an active project. And you have a **BigQuery Admin** or **BigQuery Data Owner** role ([how to set up GCP](https://www.owox.com/docs/storages/supported-storages/google-bigquery)).
 -   OWOX BI Streaming is available in your plan. If it’s not, write to your OWOX manager ([bi@owox.com](mailto:bi@owox.com)). 
 
 ### Streaming types
@@ -74,7 +74,7 @@ To start collecting user behavior data from your website, you'll need to configu
 
 ![09.png](https://cdn.owox.com/plugins/streaming/ga4-events-based-setup/09/public)
 
-5.2. In the opened dialog, where you can choose one of the shared datasets in the list. If this list is empty, or you didn’t find the desired dataset, you can click the ‘**Grant access…**’ button and add a new dataset [following the instructions](https://www.owox.com/docs/storages/google-bigquery/).
+5.2. In the opened dialog, where you can choose one of the shared datasets in the list. If this list is empty, or you didn’t find the desired dataset, you can click the ‘**Grant access…**’ button and add a new dataset [following the instructions](https://www.owox.com/docs/storages/supported-storages/google-bigquery).
 
 ![10.png](https://cdn.owox.com/plugins/streaming/ga4-events-based-setup/10/public)
 
@@ -125,7 +125,7 @@ Before you begin, ensure you meet the following prerequisites:
 
 1.  **Google Cloud Platform (GCP):**
     -   You must use GCP and have an active project.
-    -   Ensure you have the **BigQuery Admin** or **BigQuery Data Owner** role ([how to set up GCP](https://www.owox.com/docs/storages/google-bigquery/)).
+    -   Ensure you have the **BigQuery Admin** or **BigQuery Data Owner** role ([how to set up GCP](https://www.owox.com/docs/storages/supported-storages/google-bigquery)).
 2.  **OWOX BI Streaming Availability:** Confirm that OWOX BI Streaming is included in your plan. If not, contact your OWOX manager at [bi@owox.com](mailto:bi@owox.com).
 3.  **Access to Website Server Settings or CDN:** You’ll need administrative access to configure your server or CDN.
 

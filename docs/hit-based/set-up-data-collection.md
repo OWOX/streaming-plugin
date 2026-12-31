@@ -165,7 +165,7 @@ You can use [Google Firebase](https://firebase.google.com/features/analytics/) f
 
 ### Getting started requirements
 
--   You are using the Google Cloud Platform and have an active project. And you have a **BigQuery Admin** or **BigQuery Data Owner** role ([how to set up GCP](https://www.owox.com/docs/storages/google-bigquery/)).
+-   You are using the Google Cloud Platform and have an active project. And you have a **BigQuery Admin** or **BigQuery Data Owner** role ([how to set up GCP](https://www.owox.com/docs/storages/supported-storages/google-bigquery)).
 -   OWOX BI Streaming is available in your plan. If it’s not, write to your OWOX manager ([bi@owox.com](mailto:bi@owox.com)).
 
 ### Step-by-step setup
